@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Salom, men Nurbek!
 
-<!--
-**nurbekyandashov1-ship-it/nurbekyandashov1-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 Men haqimda
+- 🎓 **TATU Zarafshon filiali** talabasi ("Dasturiy injiniring", masofaviy)
+- 🛠️ **Yo'nalishim:** Python & Frontend Web Development (HTML, CSS, JS)
+- 🎯 **Maqsadim:** Kuchli amaliy loyihalar yaratadigan Software Engineer bo'lish
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Texnologiyalar va Vositalar
+- **Tillar:** Python, JavaScript, HTML5, CSS3
+- **Vositalar:** Git, GitHub, VS Code
+
+---
+
+### 📜 Sertifikatlar
+- **Frontend Dasturlash** — *Sensorika Academy* (ID: 8781006-YNS | 16.06.2022)
+- **Python Dasturlash** — *Sensorika Academy* (ID: 12060909-YNS | 20.09.2022)
+
+---
+
+### 📬 Aloqa
+- Telegram: [@Nurbek_yandashov](https://t.me/Nurbek_yandashov)
+- Tel: +998 97 015 08 18
